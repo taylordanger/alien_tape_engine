@@ -131,3 +131,39 @@ body:after{
   .roster-panel{max-width:100%;order:2}
   .skirmish-panel{order:1}
 }
+
+/* Shaved-corner pseudo-element approach (covers the corner with parent's background) */
+.shaved{position:relative;overflow:visible}
+.shaved::before{content:"";position:absolute;pointer-events:none;z-index:2;}
+
+/* default variables: shave size and border offset */
+:root{--shave-size:28px;--shave-border-offset:1px}
+
+/* Top-left shaved corner */
+.shaved--tl::before{
+  width:var(--shave-size);height:var(--shave-size);
+  top:calc(-1 * var(--shave-border-offset));left:calc(-1 * var(--shave-border-offset));
+  background:inherit;transform:rotate(45deg);transform-origin:top left;
+}
+
+/* Top-right shaved corner */
+.shaved--tr::before{
+  width:var(--shave-size);height:var(--shave-size);
+  top:calc(-1 * var(--shave-border-offset));right:calc(-1 * var(--shave-border-offset));
+  background:inherit;transform:rotate(-45deg);transform-origin:top right;
+}
+
+/* Bottom-left shaved corner */
+.shaved--bl::before{
+  width:var(--shave-size);height:var(--shave-size);
+  bottom:calc(-1 * var(--shave-border-offset));left:calc(-1 * var(--shave-border-offset));
+  background:inherit;transform:rotate(-45deg);transform-origin:bottom left;
+}
+
+/* Bottom-right shaved corner */
+.shaved--br::before{
+  width:var(--shave-size);height:var(--shave-size);
+  bottom:calc(-1 * var(--shave-border-offset));right:calc(-1 * var(--shave-border-offset));
+  background:inherit;transform:rotate(45deg);transform-origin:bottom right;
+}
+
