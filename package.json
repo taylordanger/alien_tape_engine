@@ -7,7 +7,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d alien_RPG_static"
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "pdfjs-dist": "^5.5.207",
