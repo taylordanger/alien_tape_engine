@@ -134,36 +134,36 @@ body:after{
 
 /* Shaved-corner pseudo-element approach (covers the corner with parent's background) */
 .shaved{position:relative;overflow:visible}
-.shaved::before{content:"";position:absolute;pointer-events:none;z-index:2;}
+.shaved::before{content:"";position:absolute;pointer-events:none;z-index:999;background:var(--page-bg);}
 
 /* default variables: shave size and border offset */
-:root{--shave-size:28px;--shave-border-offset:1px}
+:root{--shave-size:28px;--shave-border-offset:1px;--page-bg: radial-gradient(ellipse at top left, rgba(0,255,160,0.02), transparent 20%), linear-gradient(180deg,#041018,#001014)}
 
 /* Top-left shaved corner */
 .shaved--tl::before{
   width:var(--shave-size);height:var(--shave-size);
   top:calc(-1 * var(--shave-border-offset));left:calc(-1 * var(--shave-border-offset));
-  background:inherit;transform:rotate(45deg);transform-origin:top left;
+  transform:rotate(45deg);transform-origin:top left;
 }
 
 /* Top-right shaved corner */
 .shaved--tr::before{
   width:var(--shave-size);height:var(--shave-size);
   top:calc(-1 * var(--shave-border-offset));right:calc(-1 * var(--shave-border-offset));
-  background:inherit;transform:rotate(-45deg);transform-origin:top right;
+  transform:rotate(-45deg);transform-origin:top right;
 }
 
 /* Bottom-left shaved corner */
 .shaved--bl::before{
   width:var(--shave-size);height:var(--shave-size);
   bottom:calc(-1 * var(--shave-border-offset));left:calc(-1 * var(--shave-border-offset));
-  background:inherit;transform:rotate(-45deg);transform-origin:bottom left;
+  transform:rotate(-45deg);transform-origin:bottom left;
 }
 
 /* Bottom-right shaved corner */
 .shaved--br::before{
   width:var(--shave-size);height:var(--shave-size);
   bottom:calc(-1 * var(--shave-border-offset));right:calc(-1 * var(--shave-border-offset));
-  background:inherit;transform:rotate(45deg);transform-origin:bottom right;
+  transform:rotate(45deg);transform-origin:bottom right;
 }
 
