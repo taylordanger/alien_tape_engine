@@ -49,7 +49,7 @@ export default function DiceRoller({ chars }: any){
 
   return (
     <div className="panel">
-      <h3>YZE Dice</h3>
+      <h3>Rolls</h3>
       <div style={{display:'flex',gap:8,alignItems:'center'}}>
           <label>Char:
             <select value={selectedChar||''} onChange={e=>setSelectedChar(e.target.value||null)} style={{marginLeft:8}}>

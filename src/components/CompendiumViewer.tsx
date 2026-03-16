@@ -15,7 +15,7 @@ export default function CompendiumViewer(){
 
   return (
     <div className="panel">
-      <h3>Compendium</h3>
+      <h3>tables</h3>
       <input placeholder="Search tables..." value={query} onChange={e=>setQuery(e.target.value)} />
       <div style={{maxHeight:180,overflow:'auto',marginTop:8}}>
         {tables.map((t:any)=> (
@@ -28,7 +28,6 @@ export default function CompendiumViewer(){
         ))}
       </div>
       <div className="panel log" style={{marginTop:8}}>
-        <h4>Recent</h4>
         <div className="logContent">{log.map((l,i)=><div key={i}>{l}</div>)}</div>
       </div>
     </div>

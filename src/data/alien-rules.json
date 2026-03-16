@@ -2,7 +2,7 @@
   "name": "Alien RPG System",
   "img": "systems/alienrpg/images/mother-instructions/alien-banner-foundry.webp",
   "caption": "",
-  "description": "<h1>Alien RPG System</h1><p>Official system for playing the ENNIE award winning Alien RPG by Free League on Foundry VTT. <br /><br />Created by Paul Watson <br />See the Journal Entry \"MO/TH/ER Instructions\" for an overview on how to use the system and it's features.<br /><br />The core system provides support for:</p><ul><li>Character and Synthetic sheets, Creature sheets, Territories and Vehicle sheets.</li><li>Items</li><li>Customisable Fonts and text colours.</li><li>2 sets of custom Alien RPG 3D dice are integrated if using the \"Dice So Nice\" module.</li></ul><p>Should you wish to populate the system with game content for your own use please purchase the rules from Free League Publishing: <a href=\"https://frialigan.se/en/games/alien/\">Free League - Alien RPG</a> or better still purchase the Starter Set or Core Rules modules. <br /><br /><strong>Official Modules:</strong><br />Save the effort of inputting all the data from the books by purchasing the official modules from Free League: <br /><a href=\"https://freeleaguepublishing.com/shop/alien-rpg-2/foundry-vtt-module-starter-set/\">Alien RPG Starter Set</a> <br /><a href=\"https://freeleaguepublishing.com/shop/alien-rpg-2/foundry-vtt-module-core-rulebook/\">Alien RPG Core Rule Book</a> <br /><a href=\"https://freeleaguepublishing.com/shop/alien-rpg-2/foundry-vtt-module-destroyer-of-worlds/\">Destroyer of Worlds Scenario</a><br /><a href=\"https://freeleaguepublishing.com/shop/alien-rpg-2/foundry-vtt-module-colonial-marines/\">Colonial Marines</a><br /><a href=\"https://freeleaguepublishing.com/shop/alien-rpg-2/foundry-vtt-module-heart-of-darkness/\">Heart of Darkness</a><br /><a href=\"https://freeleaguepublishing.com/shop/alien-rpg-2/foundry-vtt-module-building-better-worlds/\">Building Better Worlds</a></p>",
+  "description": "<h1>Alien RPG System</h1>Official system for playing the ENNIE award winning Alien RPG by Free League on Foundry VTT. <br /><br />Created by Paul Watson <br />See the Journal Entry \"MO/TH/ER Instructions\" for an overview on how to use the system and it's features.<br /><br />The core system provides support for:<ul><li>Character and Synthetic sheets, Creature sheets, Territories and Vehicle sheets.</li><li>Items</li><li>Customisable Fonts and text colours.</li><li>2 sets of custom Alien RPG 3D dice are integrated if using the \"Dice So Nice\" module.</li></ul>Should you wish to populate the system with game content for your own use please purchase the rules from Free League Publishing: <a href=\"https://frialigan.se/en/games/alien/\">Free League - Alien RPG</a> or better still purchase the Starter Set or Core Rules modules. <br /><br /><strong>Official Modules:</strong><br />Save the effort of inputting all the data from the books by purchasing the official modules from Free League: <br /><a href=\"https://freeleaguepublishing.com/shop/alien-rpg-2/foundry-vtt-module-starter-set/\">Alien RPG Starter Set</a> <br /><a href=\"https://freeleaguepublishing.com/shop/alien-rpg-2/foundry-vtt-module-core-rulebook/\">Alien RPG Core Rule Book</a> <br /><a href=\"https://freeleaguepublishing.com/shop/alien-rpg-2/foundry-vtt-module-destroyer-of-worlds/\">Destroyer of Worlds Scenario</a><br /><a href=\"https://freeleaguepublishing.com/shop/alien-rpg-2/foundry-vtt-module-colonial-marines/\">Colonial Marines</a><br /><a href=\"https://freeleaguepublishing.com/shop/alien-rpg-2/foundry-vtt-module-heart-of-darkness/\">Heart of Darkness</a><br /><a href=\"https://freeleaguepublishing.com/shop/alien-rpg-2/foundry-vtt-module-building-better-worlds/\">Building Better Worlds</a>",
   "sort": 0,
   "actors": [],
   "combats": [],
@@ -30,7 +30,7 @@
           ],
           "drawn": false,
           "_stats": {},
-          "description": "<b>KEEPING IT TOGETHER:</b> You manage to keep your nerves in check. Barely.",
+          "description": "KEEPING IT TOGETHER: You manage to keep your nerves in check. Barely.",
           "name": ""
         },
         {
@@ -45,7 +45,7 @@
           ],
           "drawn": false,
           "_stats": {},
-          "description": "<b>NERVOUS TWITCH:</b>  Your STRESS LEVEL, and the STRESS LEVEL of all friendly PCs in SHORT range of you, increases by one.'",
+          "description": "NERVOUS TWITCH:  Your STRESS LEVEL, and the STRESS LEVEL of all friendly PCs in SHORT range of you, increases by one.'",
           "name": ""
         },
         {
@@ -60,7 +60,7 @@
           ],
           "drawn": false,
           "_stats": {},
-          "description": "<b>TREMBLE:</b>  You start to tremble uncontrollably. All skill rolls using AGILITY suffer a –2 modification until your panic stops.",
+          "description": "TREMBLE:  You start to tremble uncontrollably. All skill rolls using AGILITY suffer a –2 modification until your panic stops.",
           "name": ""
         },
         {
@@ -75,7 +75,7 @@
           ],
           "drawn": false,
           "_stats": {},
-          "description": "<b>DROP ITEM:</b>  Whether by stress, confusion or the realization that you’re all going to die anyway, you drop a weapon or other important item—the GM decides which one. Your STRESS LEVEL increases by one.",
+          "description": "DROP ITEM:  Whether by stress, confusion or the realization that you’re all going to die anyway, you drop a weapon or other important item—the GM decides which one. Your STRESS LEVEL increases by one.",
           "name": ""
         },
         {
@@ -90,7 +90,7 @@
           ],
           "drawn": false,
           "_stats": {},
-          "description": "<b>FREEZE:</b>  You’re frozen by fear or stress for one Round, losing your next slow action. Your STRESS LEVEL, and the STRESS LEVEL of all friendly PCs in SHORT range of you, increases by one",
+          "description": "FREEZE:  You’re frozen by fear or stress for one Round, losing your next slow action. Your STRESS LEVEL, and the STRESS LEVEL of all friendly PCs in SHORT range of you, increases by one",
           "name": ""
         },
         {
@@ -105,7 +105,7 @@
           ],
           "drawn": false,
           "_stats": {},
-          "description": "<b>SEEK COVER:</b>  You must use your next action to move away from danger and find a safe spot if possible. You are allowed to make a retreat roll (see page 93) if you have an enemy at ENGAGED range. Your STRESS LEVEL is decreased by one, but the STRESS LEVEL of all friendly PCs in SHORT range increases by one. After one Round, you can act normally.",
+          "description": "SEEK COVER:  You must use your next action to move away from danger and find a safe spot if possible. You are allowed to make a retreat roll (see page 93) if you have an enemy at ENGAGED range. Your STRESS LEVEL is decreased by one, but the STRESS LEVEL of all friendly PCs in SHORT range increases by one. After one Round, you can act normally.",
           "name": ""
         },
         {
@@ -120,7 +120,7 @@
           ],
           "drawn": false,
           "_stats": {},
-          "description": "<b>SCREAM:</b> You scream your lungs out for one Round, losing your next slow action. Your STRESS LEVEL is decreased by one, but every friendly character who hears your scream must make an immediate Panic Roll.",
+          "description": "SCREAM: You scream your lungs out for one Round, losing your next slow action. Your STRESS LEVEL is decreased by one, but every friendly character who hears your scream must make an immediate Panic Roll.",
           "name": ""
         },
         {
@@ -135,7 +135,7 @@
           ],
           "drawn": false,
           "_stats": {},
-          "description": "<b>FLEE:</b>  You just can’t take it anymore. You must flee to a safe place and refuse to leave it. You won’t attack anyone and won’t attempt anything dangerous. You are not allowed to make a retreat roll (see page 93) if you have an enemy at ENGAGED range when you flee. Your STRESS LEVEL is decreased by one, but every friendly character who sees you run must make an immediate Panic Roll.",
+          "description": "FLEE:  You just can’t take it anymore. You must flee to a safe place and refuse to leave it. You won’t attack anyone and won’t attempt anything dangerous. You are not allowed to make a retreat roll (see page 93) if you have an enemy at ENGAGED range when you flee. Your STRESS LEVEL is decreased by one, but every friendly character who sees you run must make an immediate Panic Roll.",
           "name": ""
         },
         {
@@ -150,7 +150,7 @@
           ],
           "drawn": false,
           "_stats": {},
-          "description": "<b>BERSERK:</b>  You must immediately attack the nearest person or creature, friendly or not. You won’t stop until you or the target is Broken. Every friendly character who witnesses your rampage must make an immediate Panic Roll",
+          "description": "BERSERK:  You must immediately attack the nearest person or creature, friendly or not. You won’t stop until you or the target is Broken. Every friendly character who witnesses your rampage must make an immediate Panic Roll",
           "name": ""
         },
         {
@@ -165,7 +165,7 @@
           ],
           "drawn": false,
           "_stats": {},
-          "description": "<b>CATATONIC:</b>  You collapse to the floor and can’t talk or move, staring blankly into oblivion.",
+          "description": "CATATONIC:  You collapse to the floor and can’t talk or move, staring blankly into oblivion.",
           "name": ""
         }
       ],
@@ -197,7 +197,7 @@
           "_id": "Pt1rhFWmxVl4iBSL",
           "name": "Keeping Cool.",
           "img": "icons/svg/d20-black.svg",
-          "description": "<p>No effect.</p>",
+          "description": "No effect.",
           "drawn": false,
           "flags": {},
           "_stats": {},
@@ -213,7 +213,7 @@
           "_id": "CueM1g355QRcdKx4",
           "name": "Jumpy.",
           "img": "icons/svg/d20-black.svg",
-          "description": "<p>When you push a skill roll, you gain +2 stress level instead of +1.</p>",
+          "description": "When you push a skill roll, you gain +2 stress level instead of +1.",
           "drawn": false,
           "flags": {},
           "_stats": {},
@@ -229,7 +229,7 @@
           "_id": "YjWehDmzWfaTUvu5",
           "name": "Tunnel Vision.",
           "img": "icons/svg/d20-black.svg",
-          "description": "<p>All skill rolls based on Wits get –2 dice.</p>",
+          "description": "All skill rolls based on Wits get –2 dice.",
           "drawn": false,
           "flags": {},
           "_stats": {},
@@ -245,7 +245,7 @@
           "_id": "16Uu6Nw57e80kZNZ",
           "name": "Aggravated.",
           "img": "icons/svg/d20-black.svg",
-          "description": "<p>All skill rolls based on Empathy get –2 dice.</p>",
+          "description": "All skill rolls based on Empathy get –2 dice.",
           "drawn": false,
           "flags": {},
           "_stats": {},
@@ -261,7 +261,7 @@
           "_id": "W01K7MHEhlfMnkq2",
           "name": "Shakes.",
           "img": "icons/svg/d20-black.svg",
-          "description": "<p>All skill rolls based on Agility get –2 dice.</p>",
+          "description": "All skill rolls based on Agility get –2 dice.",
           "drawn": false,
           "flags": {},
           "_stats": {},
@@ -277,7 +277,7 @@
           "_id": "JwdRWIISN8V3FikU",
           "name": "Frantic.",
           "img": "icons/svg/d20-black.svg",
-          "description": "<p>All skill rolls based on Strength get –2 dice.</p>",
+          "description": "All skill rolls based on Strength get –2 dice.",
           "drawn": false,
           "flags": {},
           "_stats": {},
@@ -293,7 +293,7 @@
           "_id": "rs5CoqKIg9VWGpZK",
           "name": "Deflated.",
           "img": "icons/svg/d20-black.svg",
-          "description": "<p>You cannot push any skill rolls. If you are Jumpy (#1 above), remove that response, and ignore any further Jumpy results while Deflated.</p>",
+          "description": "You cannot push any skill rolls. If you are Jumpy (#1 above), remove that response, and ignore any further Jumpy results while Deflated.",
           "drawn": false,
           "flags": {},
           "_stats": {},
@@ -309,7 +309,7 @@
           "_id": "PHU80zr4Y052SM2U",
           "name": "Mess Up.",
           "img": "icons/svg/d20-black.svg",
-          "description": "<p>Your action fails regardless of rolled and you gain +1 stress level.</p>",
+          "description": "Your action fails regardless of rolled and you gain +1 stress level.",
           "drawn": false,
           "flags": {},
           "_stats": {},

@@ -14,7 +14,7 @@ import NotesPanel from './components/NotesPanel'
 import DMPanel from './components/DMPanel'
 
 export default function App() {
-  const [log, setLog] = useState<string[]>(['Welcome, user. Ship AI online.'])
+  const [log, setLog] = useState<string[]>(['Welcome, user. MU/TH/UR 6000 mainframe online.'])
   const [chars, setChars] = useState<any[]>([])
   const [selectedCharId, setSelectedCharId] = useState<string | null>(null)
 
@@ -42,18 +42,39 @@ export default function App() {
   return (
     <TerminalUI title="ALIEN • TAPE ENGINE" onOpenNav={()=>setNavOpen(v=>!v)} isNavOpen={navOpen}>
       <MobileDrawer open={navOpen} onClose={()=>setNavOpen(false)} />
+
+         <div className="panel log">
+        <h4>MU/TH/UR 6000 mainframe log</h4>
+
+        <div className="logContent">
+          {log.map((l, i) => <div key={i}>{l}</div>)}
+        </div>
+      </div>
+        <div className="panel" style={{marginTop:22}}>
+            <h3>Map / Image</h3>
+            <input type="file" accept="image/*" onChange={(e)=>{
+              const f = e.target.files && e.target.files[0]
+              if(!f) return
+              const url = URL.createObjectURL(f)
+              setLog(l => [`Map uploaded: ${f.name}`, ...l])
+              const img = document.getElementById('map-img') as HTMLImageElement | null
+              if(img) img.src = url
+            }} />
+            <div className="mapBox"><img id="map-img" alt="map" />
+            </div>
+            </div>
+
+      <div style={{marginTop:12}}>
       <div className="flex-row">
         <div style={{flex:1}}>
-          <div style={{display:'flex',gap:12,alignItems:'center'}}>
+          <div style={{display:'flex',gap:22,alignItems:'center'}}>
             {selectedCharId ? (() => {
                 const sc = chars.find(c=>c.id===selectedCharId)
                 return sc ? <CharacterCard {...sc} /> : <CharacterCard name="No One" profession="—" />
               })()
               : (<CharacterCard name="No Active Character" profession="—" />)
             }
-            <div>
-              <button className="btn" onClick={doRoll}>Roll 2d6</button>
-            </div>
+           
           </div>
           <DiceRoller chars={chars} />
           <div style={{marginTop:12}}>
@@ -74,28 +95,11 @@ export default function App() {
           <div style={{marginTop:12}}>
             <CharacterRoster chars={chars} onSelect={(id:any)=>setSelectedCharId(id)} />
           </div>
-          <div className="panel" style={{marginTop:12}}>
-            <h3>Map / Image</h3>
-            <input type="file" accept="image/*" onChange={(e)=>{
-              const f = e.target.files && e.target.files[0]
-              if(!f) return
-              const url = URL.createObjectURL(f)
-              setLog(l => [`Map uploaded: ${f.name}`, ...l])
-              const img = document.getElementById('map-img') as HTMLImageElement | null
-              if(img) img.src = url
-            }} />
-            <div className="mapBox"><img id="map-img" alt="map" /></div>
-          </div>
+         
         </div>
       </div>
 
-      <div className="panel log">
-        <h4>AI Log</h4>
-        <div className="logContent">
-          {log.map((l, i) => <div key={i}>{l}</div>)}
-        </div>
-      </div>
-      <div style={{marginTop:12}}>
+     
         <SessionControls />
         <Skirmish chars={chars} />
       </div>
