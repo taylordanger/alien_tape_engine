@@ -7,6 +7,15 @@
   --panel: rgba(255,255,255,0.03);
   --glass: rgba(255,255,255,0.02);
 }
+
+/**map not taking up enough space
+need zoomable map with pan/zoom controls
+
+fix character sheet layout and spacing
+
+make 6's notification for dice rolls
+stt for DM panel 
+**/
 html,body,#root{height:100%;}
 .body,
 body{

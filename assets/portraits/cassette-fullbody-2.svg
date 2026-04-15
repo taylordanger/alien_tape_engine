@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" role="img" aria-label="Cassette futurism full body crew portrait 2">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8c8f94"/>
+      <stop offset="60%" stop-color="#707479"/>
+      <stop offset="100%" stop-color="#595d64"/>
+    </linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" seed="9"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.08"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="420" height="560" fill="url(#bg)"/>
+  <ellipse cx="210" cy="536" rx="84" ry="14" fill="#3f4449" opacity="0.52"/>
+
+  <path d="M170 126 Q210 90 250 126 L248 158 Q210 174 172 158 Z" fill="#d7b8a3"/>
+  <path d="M168 118 Q210 82 252 118 Q236 90 210 86 Q184 90 168 118 Z" fill="#2b2522"/>
+  <rect x="176" y="158" width="68" height="122" rx="24" fill="#33373f"/>
+  <rect x="130" y="180" width="34" height="122" rx="14" fill="#4b5058"/>
+  <rect x="256" y="180" width="34" height="122" rx="14" fill="#4b5058"/>
+  <path d="M142 300 L278 300 L262 484 L158 484 Z" fill="#2d415f"/>
+  <path d="M152 300 L212 300 L202 484 L148 484 Z" fill="#cf7b3f"/>
+  <path d="M208 300 L268 300 L276 484 L220 484 Z" fill="#525f80"/>
+  <rect x="148" y="480" width="52" height="42" rx="10" fill="#24272d"/>
+  <rect x="222" y="480" width="52" height="42" rx="10" fill="#24272d"/>
+  <path d="M152 170 L136 236" stroke="#1f2328" stroke-width="7"/>
+  <circle cx="137" cy="238" r="8" fill="#1f2328"/>
+
+  <rect x="12" y="12" width="396" height="536" fill="none" stroke="#22262b" stroke-opacity="0.6"/>
+  <rect width="420" height="560" filter="url(#grain)"/>
+</svg>

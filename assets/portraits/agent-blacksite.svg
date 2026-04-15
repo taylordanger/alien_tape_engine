@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" role="img" aria-label="Company agent blacksite portrait">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1114"/>
+      <stop offset="100%" stop-color="#2b3038"/>
+    </linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.92" numOctaves="2"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.08"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="320" height="420" fill="url(#bg)"/>
+  <circle cx="160" cy="154" r="44" fill="#afb4bf"/>
+  <path d="M96 228 L224 228 L198 334 L122 334 Z" fill="#1e2530"/>
+  <path d="M120 238 L160 286 L200 238 Z" fill="#101722"/>
+  <rect x="146" y="228" width="28" height="82" fill="#cdd2da"/>
+  <rect x="64" y="248" width="50" height="90" rx="8" fill="#313b4a"/>
+  <rect x="206" y="248" width="50" height="90" rx="8" fill="#313b4a"/>
+  <rect width="320" height="420" filter="url(#grain)"/>
+</svg>

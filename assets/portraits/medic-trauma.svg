@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" role="img" aria-label="Medic trauma portrait">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16181b"/>
+      <stop offset="100%" stop-color="#343e43"/>
+    </linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="2"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.08"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="320" height="420" fill="url(#bg)"/>
+  <circle cx="160" cy="158" r="46" fill="#abb6b2"/>
+  <rect x="108" y="208" width="104" height="124" rx="12" fill="#d7dfdc"/>
+  <rect x="144" y="246" width="32" height="58" fill="#546a73"/>
+  <rect x="130" y="260" width="60" height="30" fill="#546a73"/>
+  <path d="M86 220 L116 240" stroke="#7a888e" stroke-width="6"/>
+  <path d="M204 240 L234 220" stroke="#7a888e" stroke-width="6"/>
+  <rect width="320" height="420" filter="url(#grain)"/>
+</svg>

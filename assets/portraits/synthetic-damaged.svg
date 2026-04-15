@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" role="img" aria-label="Damaged synthetic portrait">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1616"/>
+      <stop offset="100%" stop-color="#30413b"/>
+    </linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.08"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="320" height="420" fill="url(#bg)"/>
+  <circle cx="160" cy="150" r="44" fill="#a4c2b5"/>
+  <rect x="106" y="204" width="108" height="126" rx="12" fill="#4f6861"/>
+  <rect x="122" y="220" width="76" height="12" fill="#95bfb0"/>
+  <rect x="122" y="246" width="76" height="12" fill="#95bfb0"/>
+  <path d="M134 132 L188 172" stroke="#304840" stroke-width="5"/>
+  <path d="M122 274 L198 274" stroke="#2e4a40" stroke-width="8"/>
+  <rect width="320" height="420" filter="url(#grain)"/>
+</svg>

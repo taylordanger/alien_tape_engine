@@ -7,12 +7,14 @@
     "build": "vite build",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "gh-pages -d dist",
+    "session-server": "node server/session-server.cjs"
   },
   "dependencies": {
     "pdfjs-dist": "^5.5.207",
     "react": "18.2.0",
-    "react-dom": "18.2.0"
+    "react-dom": "18.2.0",
+    "ws": "^8.20.0"
   },
   "devDependencies": {
     "@types/react": "^18.0.0",

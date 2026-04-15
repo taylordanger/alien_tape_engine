@@ -3,6 +3,21 @@ import React, { useEffect, useState } from 'react'
 type Sheet = { id: string, name: string, type: string, dataUrl: string, parsed?: any }
 
 export default function CharacterSheets({ setChars }: any){
+  const ATTR_MIN = 1
+  const ATTR_MAX = 5
+  const HEALTH_MIN = 1
+  const HEALTH_MAX = 20
+  const STRESS_MIN = 0
+  const STRESS_MAX = 10
+  const RESOLVE_MIN = 0
+  const RESOLVE_MAX = 10
+
+  const clampInt = (value: any, min: number, max: number) => {
+    const n = Number(value)
+    if(Number.isNaN(n)) return min
+    return Math.max(min, Math.min(max, Math.round(n)))
+  }
+
   const [sheets, setSheets] = useState<Sheet[]>([])
   const [message, setMessage] = useState('')
 
@@ -72,6 +87,59 @@ export default function CharacterSheets({ setChars }: any){
 
   function remove(id:string){ setSheets(s=>s.filter(x=>x.id!==id)) }
 
+  function createFromSheetPrompt(defaultName:string){
+    const name = prompt('Character name', defaultName) || defaultName
+    const profession = prompt('Profession', '') || ''
+    const str = Number(prompt('STR', '1')) || 1
+    const agl = Number(prompt('AGL', '1')) || 1
+    const wit = Number(prompt('WIT', '1')) || 1
+    const emp = Number(prompt('EMP', '1')) || 1
+    const health = Number(prompt('Health', '10')) || 10
+    return { name, profession, str, agl, wit, emp, health }
+  }
+
+  function createFromSheet(s: Sheet){
+    const data = s.parsed ? {
+      name: prompt('Character name', s.parsed.name || s.name.replace(/\.[^/.]+$/, '')) || (s.parsed.name || s.name),
+      profession: prompt('Profession', s.parsed.profession || '') || (s.parsed.profession || ''),
+      str: Number(prompt('STR', String(s.parsed.str || 1))) || (s.parsed.str || 1),
+      agl: Number(prompt('AGL', String(s.parsed.agl || 1))) || (s.parsed.agl || 1),
+      wit: Number(prompt('WIT', String(s.parsed.wit || 1))) || (s.parsed.wit || 1),
+      emp: Number(prompt('EMP', String(s.parsed.emp || 1))) || (s.parsed.emp || 1),
+      health: Number(prompt('Health', String(s.parsed.health || 10))) || (s.parsed.health || 10),
+      resolve: Number(prompt('Resolve', String(s.parsed.resolve || 0))) || (s.parsed.resolve || 0),
+      stress: Number(prompt('Stress', String(s.parsed.stress || 0))) || (s.parsed.stress || 0)
+    } : createFromSheetPrompt(s.name.replace(/\.[^/.]+$/, ''))
+    try{
+      const id = Math.random().toString(36).slice(2,9)
+      const c = {
+        id,
+        ...data,
+        str: clampInt(data.str, ATTR_MIN, ATTR_MAX),
+        agl: clampInt(data.agl, ATTR_MIN, ATTR_MAX),
+        wit: clampInt(data.wit, ATTR_MIN, ATTR_MAX),
+        emp: clampInt(data.emp, ATTR_MIN, ATTR_MAX),
+        health: clampInt(data.health, HEALTH_MIN, HEALTH_MAX),
+        armor: 0,
+        weapons: [],
+        portrait: '',
+        stress: clampInt(data.stress ?? 0, STRESS_MIN, STRESS_MAX),
+        resolve: clampInt(data.resolve ?? 0, RESOLVE_MIN, RESOLVE_MAX)
+      }
+      const charsRaw = JSON.parse(localStorage.getItem('alien-tape:characters')||'[]')
+      charsRaw.unshift(c)
+      localStorage.setItem('alien-tape:characters', JSON.stringify(charsRaw))
+      try{
+        if(setChars) setChars(charsRaw)
+        else {
+          const rootSet = (window as any).__alien_setChars
+          if(rootSet) rootSet(charsRaw)
+        }
+      }catch(e){}
+      alert(`Created character ${c.name}`)
+    }catch(e){ console.error(e) }
+  }
+
   return (
     <div className="panel" aria-label="Character Sheets">
       <h3>Character Sheets</h3>
@@ -110,40 +178,4 @@ export default function CharacterSheets({ setChars }: any){
       </div>
     </div>
   )
-}
-
-function createFromSheetPrompt(defaultName:string){
-  const name = prompt('Character name', defaultName) || defaultName
-  const profession = prompt('Profession', '') || ''
-  const str = Number(prompt('STR', '1')) || 1
-  const agl = Number(prompt('AGL', '1')) || 1
-  const wit = Number(prompt('WIT', '1')) || 1
-  const emp = Number(prompt('EMP', '1')) || 1
-  const health = Number(prompt('Health', '10')) || 10
-  return { name, profession, str, agl, wit, emp, health }
-}
-
-function createFromSheet(s: Sheet){
-  const data = s.parsed ? {
-    name: prompt('Character name', s.parsed.name || s.name.replace(/\.[^/.]+$/, '')) || (s.parsed.name || s.name),
-    profession: prompt('Profession', s.parsed.profession || '') || (s.parsed.profession || ''),
-    str: Number(prompt('STR', String(s.parsed.str || 1))) || (s.parsed.str || 1),
-    agl: Number(prompt('AGL', String(s.parsed.agl || 1))) || (s.parsed.agl || 1),
-    wit: Number(prompt('WIT', String(s.parsed.wit || 1))) || (s.parsed.wit || 1),
-    emp: Number(prompt('EMP', String(s.parsed.emp || 1))) || (s.parsed.emp || 1),
-    health: Number(prompt('Health', String(s.parsed.health || 10))) || (s.parsed.health || 10),
-    resolve: Number(prompt('Resolve', String(s.parsed.resolve || 0))) || (s.parsed.resolve || 0),
-    stress: Number(prompt('Stress', String(s.parsed.stress || 0))) || (s.parsed.stress || 0)
-  } : createFromSheetPrompt(s.name.replace(/\.[^/.]+$/, ''))
-  try{
-    const id = Math.random().toString(36).slice(2,9)
-    const c = { id, ...data, armor:0, weapons: [], stress: 0, resolve: 0 }
-    // update localStorage
-    const charsRaw = JSON.parse(localStorage.getItem('alien-tape:characters')||'[]')
-    charsRaw.unshift(c)
-    localStorage.setItem('alien-tape:characters', JSON.stringify(charsRaw))
-    // if setChars prop provided, call it; else fall back to global helper
-    try{ if(setChars) setChars(charsRaw); else { const rootSet = (window as any).__alien_setChars; if(rootSet) rootSet(charsRaw) } }catch(e){}
-    alert(`Created character ${c.name}`)
-  }catch(e){ console.error(e) }
 }

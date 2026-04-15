@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" role="img" aria-label="Cassette futurism full body crew portrait 1">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8a8f95"/>
+      <stop offset="55%" stop-color="#6b7076"/>
+      <stop offset="100%" stop-color="#545960"/>
+    </linearGradient>
+    <radialGradient id="light" cx="50%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="5"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.08"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="420" height="560" fill="url(#bg)"/>
+  <rect width="420" height="560" fill="url(#light)"/>
+  <ellipse cx="210" cy="536" rx="82" ry="14" fill="#3d4146" opacity="0.55"/>
+
+  <path d="M171 124 Q210 92 249 124 L248 156 Q210 172 172 156 Z" fill="#d9bea6"/>
+  <path d="M170 116 Q210 78 250 116 Q238 90 210 84 Q182 90 170 116 Z" fill="#1d2026"/>
+  <rect x="180" y="157" width="60" height="116" rx="22" fill="#2b2d31"/>
+  <rect x="174" y="172" width="72" height="52" rx="12" fill="#1e2024"/>
+  <rect x="132" y="174" width="36" height="134" rx="16" fill="#252932"/>
+  <rect x="252" y="174" width="36" height="134" rx="16" fill="#252932"/>
+  <rect x="138" y="274" width="148" height="24" rx="10" fill="#d07839"/>
+  <path d="M152 298 L208 298 L198 476 L144 476 Z" fill="#bf7b3a"/>
+  <path d="M212 298 L268 298 L278 476 L222 476 Z" fill="#3d4d79"/>
+  <rect x="146" y="472" width="50" height="48" rx="10" fill="#25282e"/>
+  <rect x="224" y="472" width="50" height="48" rx="10" fill="#25282e"/>
+  <rect x="162" y="200" width="9" height="26" rx="4" fill="#d7d7d7"/>
+  <rect x="248" y="205" width="9" height="26" rx="4" fill="#d7d7d7"/>
+
+  <rect x="12" y="12" width="396" height="536" fill="none" stroke="#21252a" stroke-opacity="0.6"/>
+  <rect width="420" height="560" filter="url(#grain)"/>
+</svg>

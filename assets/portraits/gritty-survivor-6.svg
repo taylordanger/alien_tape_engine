@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" role="img" aria-label="Cassette-futurism survivor portrait 6">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121616"/>
+      <stop offset="100%" stop-color="#405252"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="66%" cy="14%" r="56%">
+      <stop offset="0%" stop-color="#d9fff4" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#d9fff4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="skin" cx="50%" cy="37%" r="60%">
+      <stop offset="0%" stop-color="#d8cdc3"/>
+      <stop offset="58%" stop-color="#b7aca3"/>
+      <stop offset="100%" stop-color="#7e746d"/>
+    </radialGradient>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.84" numOctaves="3" seed="53"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.1"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="420" height="560" fill="url(#base)"/>
+  <rect x="26" y="24" width="368" height="512" rx="8" fill="#131c1c" stroke="#9ac0bd" stroke-opacity="0.33"/>
+  <rect x="42" y="52" width="336" height="400" fill="#233232"/>
+  <rect x="42" y="52" width="336" height="400" fill="url(#lamp)"/>
+  <path d="M130 182 Q210 90 290 182 L282 262 Q210 316 138 262 Z" fill="url(#skin)"/>
+  <path d="M130 182 Q210 90 290 182 Q284 142 260 114 Q236 90 210 86 Q184 90 160 114 Q136 142 130 182 Z" fill="#313a39"/>
+  <circle cx="178" cy="208" r="12" fill="#464038"/>
+  <circle cx="242" cy="208" r="12" fill="#464038"/>
+  <path d="M174 262 Q210 298 246 262" stroke="#5e584c" stroke-width="6" fill="none"/>
+  <path d="M112 312 Q210 272 308 312 L286 452 L134 452 Z" fill="#526666"/>
+  <rect x="42" y="468" width="336" height="52" fill="#192626"/>
+  <text x="56" y="500" fill="#b9dfda" font-family="monospace" font-size="14">TAPE-ID 0615 // SYNTH WATCH</text>
+  <g opacity="0.14">
+    <rect x="42" y="72" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="92" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="112" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="132" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="152" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="172" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="192" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="212" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="232" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="252" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="272" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="292" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="312" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="332" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="352" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="372" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="392" width="336" height="2" fill="#ebfffb"/>
+    <rect x="42" y="412" width="336" height="2" fill="#ebfffb"/>
+  </g>
+  <rect width="420" height="560" filter="url(#noise)"/>
+</svg>

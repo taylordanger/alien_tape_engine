@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" role="img" aria-label="Pilot portrait">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#121a24"/>
+      <stop offset="100%" stop-color="#202d3f"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.07"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="320" height="420" fill="url(#bg)"/>
+  <circle cx="160" cy="170" r="52" fill="#99aab4"/>
+  <rect x="104" y="130" width="112" height="44" rx="22" fill="#2b3947"/>
+  <rect x="120" y="136" width="80" height="30" rx="15" fill="#63839f"/>
+  <rect x="112" y="220" width="96" height="90" rx="12" fill="#6f8089"/>
+  <path d="M50 340 L270 340 L230 390 L90 390 Z" fill="#2d3d4f"/>
+  <rect x="0" y="0" width="320" height="420" filter="url(#grain)"/>
+</svg>
