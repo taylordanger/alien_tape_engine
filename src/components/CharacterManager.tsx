@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { save, load } from '../lib/persist'
-import { PORTRAIT_OPTIONS, getRandomPortraitSrc } from '../lib/portraits'
+import { ALL_PORTRAIT_OPTIONS, getRandomPortraitSrc } from '../lib/portraits'
 
 type Weapon = { id: string, name: string, baseDamage: number, damageType: string }
 type Character = { id: string, name: string, profession: string, str:number, agl:number, wit:number, emp:number, health:number, armor?: number, weapons?: Weapon[], stress?: number, resolve?: number, portrait?: string, ownerId?: string }
@@ -282,7 +282,7 @@ export default function CharacterManager({ chars: externalChars, setChars: setEx
         <input placeholder="Profession" value={profession} onChange={e=>setProfession(e.target.value)} />
         <select value={newPortrait} onChange={e=>setNewPortrait(e.target.value)} aria-label="New character portrait">
           <option value="">No portrait selected</option>
-          {PORTRAIT_OPTIONS.map(o => <option key={o.key} value={o.src}>{o.label}</option>)}
+          {ALL_PORTRAIT_OPTIONS.map(o => <option key={o.key} value={o.src}>{o.label}</option>)}
         </select>
         <label className="btn" style={{cursor:'pointer'}}>
           Upload Portrait
@@ -373,7 +373,7 @@ export default function CharacterManager({ chars: externalChars, setChars: setEx
                 <input value={c.profession} onChange={e=>updateChar(c.id,{profession:e.target.value})} />
                 <select value={c.portrait || ''} onChange={e=>updateChar(c.id,{portrait:e.target.value})} aria-label={`Portrait for ${c.name}`}>
                   <option value="">No portrait selected</option>
-                  {PORTRAIT_OPTIONS.map(o => <option key={o.key} value={o.src}>{o.label}</option>)}
+                  {ALL_PORTRAIT_OPTIONS.map(o => <option key={o.key} value={o.src}>{o.label}</option>)}
                 </select>
                 <label className="btn" style={{cursor:'pointer',marginTop:0,padding:'8px 10px',minHeight:30}}>
                   Upload

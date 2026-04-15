@@ -4,6 +4,11 @@ export type PortraitOption = {
   src: string
 }
 
+const portraitAssetModules = import.meta.glob('/assets/portraits/*.{png,jpg,jpeg,webp,svg}', {
+  eager: true,
+  import: 'default'
+}) as Record<string, string>
+
 export const PORTRAIT_OPTIONS: PortraitOption[] = [
   { key: 'gritty_survivor_1', label: 'Gritty Survivor 1', src: '/assets/portraits/gritty-survivor-1.svg' },
   { key: 'gritty_survivor_2', label: 'Gritty Survivor 2', src: '/assets/portraits/gritty-survivor-2.svg' },
@@ -20,6 +25,7 @@ export const PORTRAIT_OPTIONS: PortraitOption[] = [
   { key: 'marine', label: 'Colonial Marine', src: '/assets/portraits/marine.svg' },
   { key: 'marine_hardened', label: 'Marine (Hardened)', src: '/assets/portraits/marine-hardened.svg' },
   { key: 'pilot', label: 'Pilot', src: '/assets/portraits/pilot.svg' },
+  { key: 'pilot_png', label: 'Pilot (PNG)', src: '/assets/portraits/pilot.png' },
   { key: 'pilot_ace', label: 'Pilot (Ace)', src: '/assets/portraits/pilot-ace.svg' },
   { key: 'scientist', label: 'Scientist', src: '/assets/portraits/scientist.svg' },
   { key: 'scientist_png', label: 'Scientist (PNG)', src: '/assets/portraits/scientist.png' },
@@ -35,6 +41,25 @@ export const PORTRAIT_OPTIONS: PortraitOption[] = [
   { key: 'synthetic_damaged', label: 'Synthetic (Damaged)', src: '/assets/portraits/synthetic-damaged.svg' },
   { key: 'drifter', label: 'Drifter', src: '/assets/portraits/drifter.svg' }
 ]
+
+const dynamicPortraitOptions: PortraitOption[] = Object.entries(portraitAssetModules)
+  .map(([assetPath, src]) => {
+    const fileName = assetPath.split('/').pop() || assetPath
+    const baseName = fileName.replace(/\.[^.]+$/, '')
+    const key = `asset_${baseName.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '')}`
+    const label = baseName
+      .replace(/[-_]+/g, ' ')
+      .replace(/\b\w/g, (c) => c.toUpperCase())
+    return { key, label, src }
+  })
+  .sort((a, b) => a.label.localeCompare(b.label))
+
+const seenSrc = new Set<string>()
+export const ALL_PORTRAIT_OPTIONS: PortraitOption[] = [...PORTRAIT_OPTIONS, ...dynamicPortraitOptions].filter((option) => {
+  if(seenSrc.has(option.src)) return false
+  seenSrc.add(option.src)
+  return true
+})
 
 const DEFAULT_PORTRAIT = '/assets/portraits/drifter.svg'
 
@@ -52,6 +77,6 @@ export function getPortraitForProfession(profession?: string): string {
 }
 
 export function getRandomPortraitSrc(): string {
-  const i = Math.floor(Math.random() * PORTRAIT_OPTIONS.length)
-  return PORTRAIT_OPTIONS[i]?.src || DEFAULT_PORTRAIT
+  const i = Math.floor(Math.random() * ALL_PORTRAIT_OPTIONS.length)
+  return ALL_PORTRAIT_OPTIONS[i]?.src || DEFAULT_PORTRAIT
 }
